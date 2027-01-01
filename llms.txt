@@ -1,0 +1,12 @@
+# The work cost of an unknown hot spot
+
+If a battery must gain a specified amount of energy in one attempt, how much does it matter whether the engine knows which spins are warmer?
+Hiding one warm block among M spin banks adds log M to the dimensionless free energy needed for reliable battery charging at leading order. A single energy-conserving permutation attains the full crossover.
+The engine is isolated. Spins have unit gap, the battery starts in its ground state and β is fixed and positive. There are n spins per block, ln M = o(n^(1/3)), and βΔ/ln M tends to a positive finite constant. A fixed charge probability in the crossover is a single-attempt success criterion.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/shells.md — the capacity of an energy shell
+- science/crossover.md — the search cost in the battery law
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
