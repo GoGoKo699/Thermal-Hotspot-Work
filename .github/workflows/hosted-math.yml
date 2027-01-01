@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '6dedab894c53ccc0568477d13bcfbdc3719bfee5'
+      CAPTURE_REVISION: 'a899fdcc6bfb9bd58a2c146b1de79970e6d05931'
       PROOF_PAGE: 'science/crossover.md'
     steps:
       - name: Check out validation helper source
